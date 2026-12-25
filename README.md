@@ -23,7 +23,8 @@ Sleep (stages, score, overnight respiration), HRV, all-day heart rate, resting h
 
 - **Read-only.** It can't create workouts or send them to your watch.
 - **Claude Desktop only.** It runs on your computer, so it isn't available in the Claude phone app or on claude.ai in the browser.
-- **Garmin's Personal API doesn't include** training readiness, training status, training load, VO2max, badges or gear.
+- **Garmin's Personal API doesn't include** training readiness, training status, training load, badges or gear.
+- **VO2 max:** Garmin's Personal API exposes daily VO2 max estimates. The extension has no dedicated VO2 max tool yet, but its read-only `get_endpoint` tool can use Garmin's documented `/metrics-service/metrics/maxmet/daily/{start_date}/{end_date}` endpoint. See the [VO2 max guide](https://garmin.vaw.be/en/community/extra-improve-vo2max-claude-garmin-extension) for the prompt and a manual fallback if data is unavailable.
 - Not medical advice.
 
 ## Privacy
